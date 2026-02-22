@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #0a0a0f;
+  color: #f1f5f9;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Clerk overrides */
+.cl-rootBox,
+.cl-card {
+  background: #111827 !important;
+  border: 1px solid #1e293b !important;
+  border-radius: 12px !important;
+}
+
+.cl-headerTitle,
+.cl-headerSubtitle,
+.cl-formFieldLabel,
+.cl-formFieldInput,
+.cl-footerActionText {
+  color: #f1f5f9 !important;
+}
+
+.cl-formButtonPrimary {
+  background: #6366f1 !important;
+}
+
+.cl-formButtonPrimary:hover {
+  background: #4f46e5 !important;
+}
